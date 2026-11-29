@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-11-29T08-41-01-932Z",
-  "startedAt": "2026-11-29T08:41:01.932Z",
-  "finishedAt": "2026-11-29T08:43:23.366Z",
+  "runId": "2026-11-29T21-16-00-077Z",
+  "startedAt": "2026-11-29T21:16:00.077Z",
+  "finishedAt": "2026-11-29T21:17:32.500Z",
   "status": "success",
   "sources": [
     {
@@ -24,7 +24,7 @@
       "status": "failed",
       "fetched": 0,
       "accepted": 0,
-      "errors": ["fetch failed"]
+      "errors": ["Attribute without value\nLine: 0\nColumn: 3584\nChar: i"]
     },
     {
       "sourceId": "forbes-kz",
@@ -105,13 +105,13 @@
     }
   ],
   "collected": 207,
-  "deduplicated": 24,
-  "aiRequests": 24,
-  "publishedNews": 12,
+  "deduplicated": 17,
+  "aiRequests": 17,
+  "publishedNews": 7,
   "warnings": [],
   "errors": [
     "Attribute without value\nLine: 10\nColumn: 72\nChar: >",
-    "fetch failed",
+    "Attribute without value\nLine: 0\nColumn: 3584\nChar: i",
     "kapital-kz: HTTP 403"
   ]
 }
