@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-06T08-48-56-062Z",
-  "startedAt": "2026-12-06T08:48:56.062Z",
-  "finishedAt": "2026-12-06T08:51:19.020Z",
-  "status": "success_with_warnings",
+  "runId": "2026-12-06T21-14-44-396Z",
+  "startedAt": "2026-12-06T21:14:44.396Z",
+  "finishedAt": "2026-12-06T21:16:39.260Z",
+  "status": "success",
   "sources": [
     {
       "sourceId": "adilet-legal",
@@ -105,10 +105,10 @@
     }
   ],
   "collected": 207,
-  "deduplicated": 42,
-  "aiRequests": 25,
+  "deduplicated": 21,
+  "aiRequests": 21,
   "publishedNews": 12,
-  "warnings": ["17 articles remain untranslated or failed"],
+  "warnings": [],
   "errors": [
     "Attribute without value\nLine: 10\nColumn: 72\nChar: >",
     "Attribute without value\nLine: 0\nColumn: 3584\nChar: i",
