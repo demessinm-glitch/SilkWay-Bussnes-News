@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-20T13-14-13-885Z",
-  "startedAt": "2026-12-20T13:14:13.885Z",
-  "finishedAt": "2026-12-20T13:16:27.352Z",
+  "runId": "2026-12-20T17-46-05-388Z",
+  "startedAt": "2026-12-20T17:46:05.388Z",
+  "finishedAt": "2026-12-20T17:48:02.903Z",
   "status": "success",
   "sources": [
     {
@@ -105,9 +105,9 @@
     }
   ],
   "collected": 207,
-  "deduplicated": 25,
-  "aiRequests": 25,
-  "publishedNews": 12,
+  "deduplicated": 23,
+  "aiRequests": 23,
+  "publishedNews": 9,
   "warnings": [],
   "errors": [
     "fetch failed",
