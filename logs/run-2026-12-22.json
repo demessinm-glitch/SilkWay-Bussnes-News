@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-22T07-29-53-177Z",
-  "startedAt": "2026-12-22T07:29:53.177Z",
-  "finishedAt": "2026-12-22T07:32:36.920Z",
+  "runId": "2026-12-22T19-53-43-097Z",
+  "startedAt": "2026-12-22T19:53:43.097Z",
+  "finishedAt": "2026-12-22T19:55:49.748Z",
   "status": "success_with_warnings",
   "sources": [
     {
@@ -105,10 +105,10 @@
     }
   ],
   "collected": 207,
-  "deduplicated": 57,
+  "deduplicated": 66,
   "aiRequests": 25,
   "publishedNews": 12,
-  "warnings": ["32 articles remain untranslated or failed"],
+  "warnings": ["41 articles remain untranslated or failed"],
   "errors": [
     "fetch failed",
     "Attribute without value\nLine: 0\nColumn: 3664\nChar: i",
