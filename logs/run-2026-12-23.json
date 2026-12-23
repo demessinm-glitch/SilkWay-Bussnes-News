@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-23T07-10-35-750Z",
-  "startedAt": "2026-12-23T07:10:35.750Z",
-  "finishedAt": "2026-12-23T07:13:10.871Z",
+  "runId": "2026-12-23T14-50-40-000Z",
+  "startedAt": "2026-12-23T14:50:40.000Z",
+  "finishedAt": "2026-12-23T14:53:19.180Z",
   "status": "success_with_warnings",
   "sources": [
     {
@@ -14,10 +14,10 @@
     },
     {
       "sourceId": "akorda-kz",
-      "status": "success",
-      "fetched": 9,
-      "accepted": 9,
-      "errors": []
+      "status": "failed",
+      "fetched": 0,
+      "accepted": 0,
+      "errors": ["This operation was aborted"]
     },
     {
       "sourceId": "egov-news",
@@ -63,10 +63,10 @@
     },
     {
       "sourceId": "mfa-kz",
-      "status": "failed",
-      "fetched": 0,
-      "accepted": 0,
-      "errors": ["This operation was aborted"]
+      "status": "success",
+      "fetched": 30,
+      "accepted": 30,
+      "errors": []
     },
     {
       "sourceId": "nurfin-kz",
@@ -104,15 +104,15 @@
       "errors": []
     }
   ],
-  "collected": 177,
-  "deduplicated": 63,
+  "collected": 198,
+  "deduplicated": 68,
   "aiRequests": 25,
   "publishedNews": 12,
-  "warnings": ["38 articles remain untranslated or failed"],
+  "warnings": ["43 articles remain untranslated or failed"],
   "errors": [
     "fetch failed",
+    "This operation was aborted",
     "Attribute without value\nLine: 0\nColumn: 3664\nChar: i",
-    "kapital-kz: HTTP 403",
-    "This operation was aborted"
+    "kapital-kz: HTTP 403"
   ]
 }
