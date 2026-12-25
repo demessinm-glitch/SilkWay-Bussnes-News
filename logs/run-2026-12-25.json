@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-25T07-38-03-203Z",
-  "startedAt": "2026-12-25T07:38:03.203Z",
-  "finishedAt": "2026-12-25T07:40:25.286Z",
+  "runId": "2026-12-25T19-17-12-342Z",
+  "startedAt": "2026-12-25T19:17:12.342Z",
+  "finishedAt": "2026-12-25T19:19:06.183Z",
   "status": "success_with_warnings",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "status": "failed",
       "fetched": 0,
       "accepted": 0,
-      "errors": ["fetch failed"]
+      "errors": ["Attribute without value\nLine: 10\nColumn: 72\nChar: >"]
     },
     {
       "sourceId": "akorda-kz",
@@ -24,7 +24,7 @@
       "status": "failed",
       "fetched": 0,
       "accepted": 0,
-      "errors": ["fetch failed"]
+      "errors": ["Attribute without value\nLine: 0\nColumn: 3664\nChar: i"]
     },
     {
       "sourceId": "forbes-kz",
@@ -105,9 +105,13 @@
     }
   ],
   "collected": 207,
-  "deduplicated": 50,
+  "deduplicated": 52,
   "aiRequests": 25,
   "publishedNews": 12,
-  "warnings": ["25 articles remain untranslated or failed"],
-  "errors": ["fetch failed", "fetch failed", "kapital-kz: HTTP 403"]
+  "warnings": ["27 articles remain untranslated or failed"],
+  "errors": [
+    "Attribute without value\nLine: 10\nColumn: 72\nChar: >",
+    "Attribute without value\nLine: 0\nColumn: 3664\nChar: i",
+    "kapital-kz: HTTP 403"
+  ]
 }
