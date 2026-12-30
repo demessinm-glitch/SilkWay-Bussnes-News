@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T10:00:02.828Z",
+  "generatedAt": "2026-12-30T09:49:39.193Z",
   "items": [
+    {
+      "id": "goszakup-18136709-1",
+      "noticeNumber": "18136709-1",
+      "titleOriginal": "Приобретение аммиака водного технического для АО \"Астана-Энергия\" на 2027 год",
+      "titleZh": "为阿斯塔纳能源股份公司采购2027年度工业级氨水",
+      "summaryZh": "采购标的为工业级氨水（氨）。具体采购条件请在官方页面核实。",
+      "buyerOriginal": "АО \"Астана-Энергия\"",
+      "buyerZh": "阿斯塔纳能源股份公司",
+      "regionZh": "阿斯塔纳市",
+      "methodOriginal": "Запрос ценовых предложений",
+      "methodZh": "询价采购",
+      "budgetAmount": 5073774.6,
+      "currency": "KZT",
+      "budgetTextZh": "预算金额：5,073,774.6 坚戈；税务口径以官方公告为准。",
+      "publishedAt": "2026-12-30T14:03:19+05:00",
+      "applicationStart": "2026-12-30T14:10:00+05:00",
+      "deadline": "2027-01-05T14:10:00+05:00",
+      "status": "open",
+      "sourceName": "Портал государственных закупок Республики Казахстан",
+      "sourceUrl": "https://goszakup.gov.kz/ru/announce/index/18136709?tab=lots",
+      "verifiedAt": "2026-12-30T09:49:39.184Z"
+    },
     {
       "id": "goszakup-18132642-1",
       "noticeNumber": "18132642-1",
@@ -19,7 +41,7 @@
       "publishedAt": "2026-12-29T14:35:47+05:00",
       "applicationStart": "2026-12-29T14:40:00+05:00",
       "deadline": "2026-12-31T14:40:00+05:00",
-      "status": "open",
+      "status": "closing",
       "sourceName": "Портал государственных закупок Республики Казахстан",
       "sourceUrl": "https://goszakup.gov.kz/ru/announce/index/18132642?tab=lots",
       "verifiedAt": "2026-12-29T09:59:45.681Z"
@@ -41,7 +63,7 @@
       "publishedAt": "2026-12-29T13:09:58+05:00",
       "applicationStart": "2026-12-29T14:00:00+05:00",
       "deadline": "2026-12-31T14:00:00+05:00",
-      "status": "open",
+      "status": "closing",
       "sourceName": "Портал государственных закупок Республики Казахстан",
       "sourceUrl": "https://goszakup.gov.kz/ru/announce/index/18132507?tab=lots",
       "verifiedAt": "2026-12-29T09:59:52.003Z"
@@ -85,7 +107,7 @@
       "publishedAt": "2026-12-29T12:42:33+05:00",
       "applicationStart": "2026-12-29T12:42:33+05:00",
       "deadline": "2026-12-31T12:42:33+05:00",
-      "status": "open",
+      "status": "closing",
       "sourceName": "Портал государственных закупок Республики Казахстан",
       "sourceUrl": "https://goszakup.gov.kz/ru/announce/index/18132438?tab=lots",
       "verifiedAt": "2026-12-29T10:00:02.828Z"
@@ -4379,28 +4401,6 @@
       "sourceName": "Портал государственных закупок Республики Казахстан",
       "sourceUrl": "https://goszakup.gov.kz/ru/announce/index/17860196?tab=lots",
       "verifiedAt": "2026-10-24T07:35:17.795Z"
-    },
-    {
-      "id": "goszakup-17860170-1",
-      "noticeNumber": "17860170-1",
-      "titleOriginal": "Приобретение лицензионной антивирусной программы",
-      "titleZh": "采购正版杀毒软件",
-      "summaryZh": "采购用于保护机构计算机免受病毒、恶意软件和网络威胁侵害，并保障公务信息安全的杀毒软件。请在官方页面核查采购条件。",
-      "buyerOriginal": "РГУ \"Департамент санитарно-эпидемиологического контроля Мангистауской области Комитета санитарно-эпидемиологического контроля Министерства здравоохранения Республики Казахстан\"",
-      "buyerZh": "哈萨克斯坦共和国卫生部卫生防疫监督委员会曼格斯套州卫生防疫监督局国家机构",
-      "regionZh": "曼格斯套州",
-      "methodOriginal": "Запрос ценовых предложений",
-      "methodZh": "询价采购",
-      "budgetAmount": 1081033.5,
-      "currency": "KZT",
-      "budgetTextZh": "预算金额：1,081,033.5 坚戈；税务口径以官方公告为准。",
-      "publishedAt": "2026-10-23T18:35:56+05:00",
-      "applicationStart": "2026-10-23T18:40:00+05:00",
-      "deadline": "2026-10-28T18:45:00+05:00",
-      "status": "closed",
-      "sourceName": "Портал государственных закупок Республики Казахстан",
-      "sourceUrl": "https://goszakup.gov.kz/ru/announce/index/17860170?tab=lots",
-      "verifiedAt": "2026-10-24T07:35:25.370Z"
     }
   ]
 }
